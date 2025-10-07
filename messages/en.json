@@ -1,0 +1,107 @@
+{
+  "common": {
+    "company": "Aditya Services",
+    "tagline": "Reliable Solar, Smart Savings",
+    "getQuote": "Get Quote",
+    "learnMore": "Learn More",
+    "contactUs": "Contact Us",
+    "callNow": "Call Now",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "navigation": {
+    "home": "Home",
+    "services": "Services",
+    "subsidy": "Subsidy",
+    "loans": "Loans",
+    "calculator": "Calculator",
+    "solutions": "Solutions",
+    "about": "About",
+    "contact": "Contact",
+    "blog": "Blog"
+  },
+  "hero": {
+    "title": "Power Your Home with Clean Solar Energy",
+    "subtitle": "Professional solar panel installation with government subsidy assistance and easy financing. Save up to 90% on electricity bills with our reliable solar solutions.",
+    "cta1": "Get Free Quote",
+    "cta2": "Calculate Savings",
+    "stats": {
+      "installations": "5000+ Installations",
+      "savings": "₹2Cr+ Customer Savings",
+      "experience": "10+ Years Experience",
+      "warranty": "25 Year Warranty"
+    }
+  },
+  "services": {
+    "title": "Our Solar Solutions",
+    "subtitle": "Comprehensive solar services tailored to your energy needs",
+    "onGrid": {
+      "title": "On-Grid Solar Systems",
+      "description": "Connect to the electricity grid and sell excess power back. Perfect for urban homes with reliable grid connection."
+    },
+    "offGrid": {
+      "title": "Off-Grid Solar Systems",
+      "description": "Complete energy independence with battery backup. Ideal for remote locations or areas with unreliable grid power."
+    },
+    "hybrid": {
+      "title": "Hybrid Solar Systems",
+      "description": "Best of both worlds - grid connection with battery backup for uninterrupted power supply during outages."
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Ready to start your solar journey? Contact us for a free consultation and personalized quote.",
+    "form": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "phone": "Phone Number",
+      "email": "Email Address",
+      "city": "City",
+      "state": "State",
+      "message": "Message",
+      "systemType": "Preferred System Type",
+      "systemSize": "System Size (kW)",
+      "monthlyBill": "Monthly Electricity Bill",
+      "required": "Required",
+      "optional": "Optional",
+      "sendMessage": "Send Message",
+      "terms": "I agree to receive communications about solar solutions and services"
+    },
+    "success": {
+      "title": "Message Sent Successfully!",
+      "description": "Thank you for contacting us. We've received your inquiry and will get back to you within 24 hours."
+    },
+    "error": {
+      "title": "Oops! Something went wrong",
+      "description": "We couldn't process your message right now. Please try again or contact us directly."
+    }
+  },
+  "calculator": {
+    "title": "Solar Savings Calculator",
+    "subtitle": "Calculate your potential savings with solar energy",
+    "inputs": {
+      "monthlyBill": "Monthly Electricity Bill (₹)",
+      "state": "Select Your State",
+      "rooftopArea": "Available Rooftop Area (sq ft)",
+      "phaseType": "Electricity Connection Type",
+      "desiredSize": "Desired System Size (kW)"
+    },
+    "results": {
+      "title": "Your Solar Analysis",
+      "suggestedSize": "Suggested System Size",
+      "monthlyGeneration": "Monthly Generation",
+      "capex": "Total Investment",
+      "subsidy": "Government Subsidy",
+      "netCost": "Net Cost After Subsidy",
+      "payback": "Payback Period",
+      "roi": "Return on Investment",
+      "co2Saved": "CO₂ Saved Annually"
+    }
+  }
+}

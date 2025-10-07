@@ -1,0 +1,88 @@
+{
+  "disclaimer": "All loan figures are indicative and subject to lender approval. Actual rates and terms may vary based on credit profile and lender policies.",
+  "standardLoan": {
+    "name": "Standard Solar Loan",
+    "interestRate": {
+      "min": 9.5,
+      "max": 12.0
+    },
+    "tenure": {
+      "min": 5,
+      "max": 10
+    },
+    "loanAmount": {
+      "min": 50000,
+      "max": 1000000
+    },
+    "processingFee": 1.0,
+    "features": [
+      "Minimal documentation required",
+      "No prepayment penalty after 1 year",
+      "Flexible EMI options",
+      "Quick approval in 48-72 hours"
+    ]
+  },
+  "premiumLoan": {
+    "name": "Premium Solar Loan",
+    "interestRate": {
+      "min": 8.5,
+      "max": 11.0
+    },
+    "tenure": {
+      "min": 7,
+      "max": 15
+    },
+    "loanAmount": {
+      "min": 500000,
+      "max": 5000000
+    },
+    "processingFee": 0.5,
+    "features": [
+      "Lower interest rates for higher amounts",
+      "Extended repayment tenure",
+      "Priority processing",
+      "Dedicated relationship manager"
+    ]
+  },
+  "eligibilityCriteria": {
+    "minAge": 21,
+    "maxAge": 65,
+    "minIncome": 25000,
+    "employmentTypes": ["salaried", "self-employed", "business"],
+    "creditScore": 650,
+    "documents": [
+      "Identity proof (Aadhaar/PAN)",
+      "Address proof",
+      "Income proof (salary slips/ITR)",
+      "Bank statements (6 months)",
+      "Property documents",
+      "Electricity bill"
+    ]
+  },
+  "partners": [
+    {
+      "name": "Leading Public Bank",
+      "type": "bank",
+      "minRate": 9.5,
+      "specialFeature": "Government employee benefits"
+    },
+    {
+      "name": "Trusted NBFC",
+      "type": "nbfc",
+      "minRate": 10.0,
+      "specialFeature": "Quick approval in 24 hours"
+    },
+    {
+      "name": "Digital Lender",
+      "type": "fintech",
+      "minRate": 11.0,
+      "specialFeature": "100% digital process"
+    },
+    {
+      "name": "Private Bank",
+      "type": "bank",
+      "minRate": 9.8,
+      "specialFeature": "Flexible tenure options"
+    }
+  ]
+}

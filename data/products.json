@@ -1,0 +1,131 @@
+{
+  "onGrid": [
+    {
+      "id": "on-grid-1kw",
+      "name": "1kW On-Grid System",
+      "capacity": "1kW",
+      "type": "on-grid",
+      "panelWp": 540,
+      "inverterType": "String Inverter",
+      "monthlyGeneration": "120-150 units",
+      "spaceRequired": "100 sqft",
+      "indicativePrice": "₹45,000 - ₹55,000",
+      "subsidy": "₹18,000",
+      "warranty": {
+        "panel": "25 years",
+        "inverter": "5 years",
+        "structure": "10 years"
+      }
+    },
+    {
+      "id": "on-grid-3kw",
+      "name": "3kW On-Grid System",
+      "capacity": "3kW",
+      "type": "on-grid",
+      "panelWp": 540,
+      "inverterType": "String Inverter",
+      "monthlyGeneration": "360-450 units",
+      "spaceRequired": "300 sqft",
+      "indicativePrice": "₹1,35,000 - ₹1,65,000",
+      "subsidy": "₹54,000",
+      "warranty": {
+        "panel": "25 years",
+        "inverter": "5 years",
+        "structure": "10 years"
+      }
+    },
+    {
+      "id": "on-grid-5kw",
+      "name": "5kW On-Grid System",
+      "capacity": "5kW",
+      "type": "on-grid",
+      "panelWp": 540,
+      "inverterType": "String Inverter",
+      "monthlyGeneration": "600-750 units",
+      "spaceRequired": "500 sqft",
+      "indicativePrice": "₹2,25,000 - ₹2,75,000",
+      "subsidy": "₹90,000",
+      "warranty": {
+        "panel": "25 years",
+        "inverter": "5 years",
+        "structure": "10 years"
+      }
+    },
+    {
+      "id": "on-grid-10kw",
+      "name": "10kW On-Grid System",
+      "capacity": "10kW",
+      "type": "on-grid",
+      "panelWp": 540,
+      "inverterType": "String Inverter",
+      "monthlyGeneration": "1200-1500 units",
+      "spaceRequired": "1000 sqft",
+      "indicativePrice": "₹4,50,000 - ₹5,50,000",
+      "subsidy": "₹1,80,000",
+      "warranty": {
+        "panel": "25 years",
+        "inverter": "5 years",
+        "structure": "10 years"
+      }
+    }
+  ],
+  "offGrid": [
+    {
+      "id": "off-grid-1kw",
+      "name": "1kW Off-Grid System",
+      "capacity": "1kW",
+      "type": "off-grid",
+      "panelWp": 540,
+      "inverterType": "PWM/MPPT",
+      "batteryCapacity": "100Ah",
+      "monthlyGeneration": "120-150 units",
+      "spaceRequired": "100 sqft",
+      "indicativePrice": "₹65,000 - ₹85,000",
+      "subsidy": "Not applicable",
+      "warranty": {
+        "panel": "25 years",
+        "inverter": "2 years",
+        "battery": "3 years",
+        "structure": "10 years"
+      }
+    },
+    {
+      "id": "off-grid-3kw",
+      "name": "3kW Off-Grid System",
+      "capacity": "3kW",
+      "type": "off-grid",
+      "panelWp": 540,
+      "inverterType": "MPPT",
+      "batteryCapacity": "300Ah",
+      "monthlyGeneration": "360-450 units",
+      "spaceRequired": "300 sqft",
+      "indicativePrice": "₹1,95,000 - ₹2,45,000",
+      "subsidy": "Not applicable",
+      "warranty": {
+        "panel": "25 years",
+        "inverter": "2 years",
+        "battery": "3 years",
+        "structure": "10 years"
+      }
+    },
+    {
+      "id": "off-grid-5kw",
+      "name": "5kW Off-Grid System",
+      "capacity": "5kW",
+      "type": "off-grid",
+      "panelWp": 540,
+      "inverterType": "MPPT",
+      "batteryCapacity": "500Ah",
+      "monthlyGeneration": "600-750 units",
+      "spaceRequired": "500 sqft",
+      "indicativePrice": "₹3,25,000 - ₹3,95,000",
+      "subsidy": "Not applicable",
+      "warranty": {
+        "panel": "25 years",
+        "inverter": "2 years",
+        "battery": "3 years",
+        "structure": "10 years"
+      }
+    }
+  ]
+}
