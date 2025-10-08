@@ -102,7 +102,7 @@ export default function ContactPage() {
                           <SelectValue placeholder="Select your state" />
                         </SelectTrigger>
                         <SelectContent>
-                          <SelectItem value="maharashtra">Maharashtra</SelectItem>
+                          <SelectItem value="maharashtra">Bihar</SelectItem>
                           <SelectItem value="gujarat">Gujarat</SelectItem>
                           <SelectItem value="rajasthan">Rajasthan</SelectItem>
                           <SelectItem value="karnataka">Karnataka</SelectItem>
@@ -204,15 +204,15 @@ export default function ContactPage() {
                 <CardContent className="space-y-4">
                   <div>
                     <div className="font-semibold">Sales & Inquiries</div>
-                    <div className="text-muted-foreground">+91 98765 43210</div>
+                    <div className="text-muted-foreground">+91 7219426622</div>
                   </div>
                   <div>
                     <div className="font-semibold">Technical Support</div>
-                    <div className="text-muted-foreground">+91 98765 43211</div>
+                    <div className="text-muted-foreground">+91 7979062068</div>
                   </div>
                   <div>
                     <div className="font-semibold">Customer Care</div>
-                    <div className="text-muted-foreground">+91 98765 43212</div>
+                    <div className="text-muted-foreground">+91 9852306579</div>
                   </div>
                   <Button className="w-full bg-transparent" variant="outline">
                     <Phone className="h-4 w-4 mr-2" />
@@ -249,15 +249,15 @@ export default function ContactPage() {
                 <CardContent className="space-y-2">
                   <div>
                     <div className="font-semibold">General Inquiries</div>
-                    <div className="text-muted-foreground">info@adityaservices.in</div>
+                    <div className="text-muted-foreground">adityaservices.saless@gmail.com</div>
                   </div>
                   <div>
                     <div className="font-semibold">Sales</div>
-                    <div className="text-muted-foreground">sales@adityaservices.in</div>
+                    <div className="text-muted-foreground">adityaservices.saless@gmail.com</div>
                   </div>
                   <div>
                     <div className="font-semibold">Support</div>
-                    <div className="text-muted-foreground">support@adityaservices.in</div>
+                    <div className="text-muted-foreground">adityaservices.saless@gmail.com</div>
                   </div>
                 </CardContent>
               </Card>
@@ -307,9 +307,9 @@ export default function ContactPage() {
                 <div>
                   <div className="font-semibold">Aditya Services Pvt. Ltd.</div>
                   <div className="text-muted-foreground">
-                    123 Solar Street, Green Energy Complex
+                    Jaganpura Road v
                     <br />
-                    Andheri East, Mumbai
+                    
                     <br />
                     Maharashtra 400069
                     <br />

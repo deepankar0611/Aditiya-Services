@@ -111,7 +111,7 @@ export default function ContactPage() {
                           <SelectValue placeholder="Select your state" />
                         </SelectTrigger>
                         <SelectContent>
-                          <SelectItem value="maharashtra">Maharashtra</SelectItem>
+                          <SelectItem value="maharashtra">Bihar</SelectItem>
                           <SelectItem value="gujarat">Gujarat</SelectItem>
                           <SelectItem value="rajasthan">Rajasthan</SelectItem>
                           <SelectItem value="karnataka">Karnataka</SelectItem>
